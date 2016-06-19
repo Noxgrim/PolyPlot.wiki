@@ -1,4 +1,4 @@
-## Overview
+## Table of Contents
 * [Info Box](#info-box)
 * [Input Field](#input-field)
 * [Function overview](#function-overview)
