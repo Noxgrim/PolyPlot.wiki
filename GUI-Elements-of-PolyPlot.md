@@ -37,8 +37,17 @@ mouse. If a drawn function intersects with this circle, it will be shown.
 _TODO_
 
 ## Function Overview
-_TODO_
+The function overview shows all defined functions and constants. It can be toggled by 
+pressing the `d`. 
+
+If the function is drawn on the coordinate system, it will displayed in its chosen color 
+like in the info box.The constants are shown with their numerical value rounded to two 
+decimal places.
+
+If there are too many elements to display they will not be displayed at all and the window 
+must be resized to counteract this.
 
 ## Cheat Sheet
-_TODO_
-
+An internal overview of all key bindings and mouse controls of PolyPlot.<br>
+It is divided in the categories 'Movement', 'Zoom', 'Control' and 'View'.
+To toggle it just hit the `F1`.
