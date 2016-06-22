@@ -76,7 +76,7 @@ The list must be opened with a opening bracket (`[`) and closed with a closing b
 The values in between are separated by commata (`,`). Values have the same limitations as
 base colors because they do not support transparency and and missing zeros will be filled with
 out.<br>
-**Attention:** if one color in the list is invalid (no or more than 8 characters) or the list is
+**Attention:** if one color in the list is invalid (no or more than 6 characters) or the list is
 empty, it will be regarded invalid and replaced by the default value.
 
 #### Generating Themes
