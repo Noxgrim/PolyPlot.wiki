@@ -34,7 +34,28 @@ functions and every other value will be used as a radius for a circle around the
 mouse. If a drawn function intersects with this circle, it will be shown.
 
 ## Input field
-_TODO_
+The input field is one of the most flexible elements of PolyPlot's GUI. It is used by many key
+bindings like the 'Add function' or 'Add constant' dialogs.
+
+Many of these uses have slightly different implementations but the input field has some basic
+features accessible by every context.<br>
+The input field has a basic output system that can output formatted text from the issued commands.
+There are four colors supported:
+* A default color. (`graphics.input.output-color.default`)<br>
+  Usually the same as the foreground color
+* An error color. (`graphics.input.output-color.error`)<br>
+  For outputted errors and exceptions
+* An output color. (`graphics.input.output-color.output`)<br> 
+  Usually used for the output of return values
+* An input color (`graphics.input.output-color.input`)<br>
+  Used if the input of the user is logged
+All of these colors use `graphics.scale.color` as their reference color.
+
+Output as well as input can be selected and copied and the input field can be closed at any time by pressing
+the `ESC` key. An additional feature is an internal history (queried by pressing the `↑` (history up) and `↓`  (history down) keys respectively) and multi line support of the input field by pressing any modifier and `Enter`.
+
+All input, output and history will be cleared if the input field is closed. 
+  
 
 ## Function Overview
 The function overview shows all defined functions and constants. It can be toggled by 
